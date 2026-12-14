@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sambee-app/sambee/main/images/icon/icon.svg" alt="Sambee logo" width="64" height="64">
+  <a href="https://sambee.net/">
+    <img src="https://raw.githubusercontent.com/sambee-app/sambee/main/images/icon/icon.svg" alt="Sambee logo" width="64" height="64">
+  </a>
 </p>
 
 <h1 align="center">Sambee</h1>
@@ -19,9 +21,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sambee-app/sambee/main/website/assets/images/home/sambee-screenshot-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sambee-app/sambee/main/website/assets/images/home/sambee-screenshot.png">
-    <img src="https://raw.githubusercontent.com/sambee-app/sambee/main/website/assets/images/home/sambee-screenshot.png" alt="Sambee browser workspace showing SMB shares and local drives side by side">
+    <source media="(prefers-color-scheme: dark)" srcset="https://media.githubusercontent.com/media/sambee-app/sambee/main/website/assets/images/home/sambee-screenshot-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://media.githubusercontent.com/media/sambee-app/sambee/main/website/assets/images/home/sambee-screenshot.png">
+    <img src="https://media.githubusercontent.com/media/sambee-app/sambee/main/website/assets/images/home/sambee-screenshot.png" alt="Sambee browser workspace showing SMB shares and local drives side by side">
   </picture>
 </p>
 
